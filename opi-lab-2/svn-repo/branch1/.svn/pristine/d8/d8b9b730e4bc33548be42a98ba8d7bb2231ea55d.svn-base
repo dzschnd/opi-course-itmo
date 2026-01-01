@@ -1,0 +1,10 @@
+public class K extends null {
+
+    java.util.List<String> jj();
+
+    int af();
+
+    public void bb() {
+        System.out.println(getClass().getName());
+    }
+}

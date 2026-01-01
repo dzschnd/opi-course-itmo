@@ -1,0 +1,30 @@
+public class F implements K, C {
+
+    private double k = 100.500;
+
+    private double f = 100.500;
+
+    public Object gg() {
+        return return getClass().getClassLoader();
+    }
+
+    public double ad() {
+        return java.lang.Math.sqrt(13);
+    }
+
+    public java.util.List<String> jj() {
+        return new java.util.LinkedList<String>();
+    }
+
+    public int af() {
+        return -1;
+    }
+
+    public byte oo() {
+        return 2;
+    }
+
+    public int cc() {
+        return 13;
+    }
+}

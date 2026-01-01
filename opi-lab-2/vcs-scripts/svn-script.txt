@@ -1,0 +1,99 @@
+svnadmin create svn-repo
+cd svn-repo
+svn mkdir -m "Creating trunk" file:///C:/Users/USER/intellij-workspace/opi-lab-2/svn-repo/trunk 
+
+svn co file:///C:/Users/USER/intellij-workspace/opi-lab-2/svn-repo/trunk --username User1 --password password1
+cd trunk
+
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r0\* .
+
+svn add A.java
+svn add C.java
+svn add F.java
+svn add K.java
+
+svn commit -m "Initial commit (r0)"
+
+cd ..
+svn copy file:///C:/Users/USER/intellij-workspace/opi-lab-2/svn-repo/trunk/ file:///C:/Users/USER/intellij-workspace/opi-lab-2/svn-repo/branch1 -m "Creating branch1"
+svn co file:///C:/Users/USER/intellij-workspace/opi-lab-2/svn-repo/branch1 --username User2 --password password2
+cd branch1
+
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r1\* .
+
+svn commit -m "Commit 1 (r1)"
+
+cd ..
+svn copy file:///C:/Users/USER/intellij-workspace/opi-lab-2/svn-repo/branch1/ file:///C:/Users/USER/intellij-workspace/opi-lab-2/svn-repo/branch2 -m "Creating branch2"
+svn co file:///C:/Users/USER/intellij-workspace/opi-lab-2/svn-repo/branch2 --username User2 --password password2
+cd branch2
+
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r2\* .
+
+svn commit -m "Commit 2 (r2)"
+
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r3\* .
+
+svn commit -m "Commit 3 (r3)"
+
+cd ..
+svn co file:///C:/Users/USER/intellij-workspace/opi-lab-2/svn-repo/branch1 --username User2 --password password2
+cd branch1
+
+svn merge -c 5,7 file:///C:/Users/USER/intellij-workspace/opi-lab-2/svn-repo/branch1
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r4\* .
+
+svn commit -m "Commit 4 (r4)"
+
+cd ..
+svn co file:///C:/Users/USER/intellij-workspace/opi-lab-2/svn-repo/trunk --username User1 --password password1
+cd trunk
+
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r5\* .
+
+svn commit -m "Commit 5 (r5)"
+
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r6\* .
+
+svn commit -m "Commit 6 (r6)"
+
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r7\* .
+
+svn commit -m "Commit 7 (r7)"
+
+cd ..
+svn co file:///C:/Users/USER/intellij-workspace/opi-lab-2/svn-repo/branch1 --username User2 --password password2
+cd branch1
+
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r8\* .
+
+svn commit -m "Commit 8 (r8)"
+
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r9\* .
+
+svn commit -m "Commit 9 (r9)"
+
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r10\* .
+
+svn commit -m "Commit 10 (r10)"
+
+cd ..
+svn co file:///C:/Users/USER/intellij-workspace/opi-lab-2/svn-repo/trunk --username User1 --password password1
+cd trunk
+
+svn merge -c 10,13 file:///C:/Users/USER/intellij-workspace/opi-lab-2/svn-repo/trunk
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r11\* .
+
+svn commit -m "Commit 11 (r11)"
+
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r12\* .
+
+svn commit -m "Commit 12 (r12)" 
+
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r13\* .
+
+svn commit -m "Commit 13 (r13)" 
+
+copy C:\Users\USER\intellij-workspace\opi-lab-2\src\r14\* .
+
+svn commit -m "Commit 14 (r14)" 

@@ -1,0 +1,14 @@
+public class A extends F {
+
+    private long i = 4321;
+
+    private int e = 42;
+
+    public void bb() {
+        System.out.println(getClass().getName());
+    }
+
+    public int ae() {
+        return java.lang.Math.abs(-7);
+    }
+}

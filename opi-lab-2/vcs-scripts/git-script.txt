@@ -1,0 +1,117 @@
+# Создание репозитория
+mkdir git
+cd git 
+git init .
+
+# Настройка пользователя
+git config user.name "User 1"
+git config user.email "user1@gmail.com"
+
+# r0
+cp -Force ../src/r0/* .
+git add .
+git commit -m "r0"
+
+# Меняем пользователя
+git config user.name "User 2"
+git config user.email "user2@gmail.com"
+
+# Создаём branch 1
+git checkout -b "branch1"
+
+# r1
+cp -Force ../src/r1/* .
+git add .
+git commit -m "r1"
+
+# Создаём branch 2
+git checkout -b "branch2"
+
+# r2
+cp -Force ../src/r2/* .
+git add .
+git commit -m "r2"
+
+# r3
+cp -Force ../src/r3/* .
+git add .
+git commit -m "r3"
+
+# Merge
+git checkout branch1
+git merge branch2
+
+# r4
+cp -Force ../src/r4/* .
+git add .
+git commit -m "r4"
+
+# Меняем пользователя и ветку
+git config user.name "User 1"
+git config user.email "user1@gmail.com"
+git checkout master
+
+# r5
+cp -Force ../src/r5/* .
+git add .
+git commit -m "r5"
+
+# r6
+cp -Force ../src/r6/* .
+git add .
+git commit -m "r6"
+
+# r7
+cp -Force ../src/r7/* .
+git add .
+git commit -m "r7"
+
+# Меняем пользователя и ветку
+git config user.name "User 2"
+git config user.email "user2@gmail.com"
+git checkout branch1
+
+# r8
+cp -Force ../src/r8/* .
+git add .
+git commit -m "r8"
+
+# r9
+cp -Force ../src/r9/* .
+git add .
+git commit -m "r9"
+
+# r10
+cp -Force ../src/r10/* .
+git add .
+git commit -m "r10"
+
+# Меняем пользователя и ветку
+git config user.name "User 1"
+git config user.email "user1@gmail.com"
+git checkout master
+
+# Merge 
+git merge branch1
+
+# Resolve
+cp -Force ../src/r11/* .
+
+# r11
+git add .
+git commit -m "r11"
+
+# r12
+cp -Force ../src/r12/* .
+git add .
+git commit -m "r12"
+
+# r13
+cp -Force ../src/r13/* .
+git add .
+git commit -m "r13"
+
+# r14
+cp -Force ../src/r14/* .
+git add .
+git commit -m "r14"
